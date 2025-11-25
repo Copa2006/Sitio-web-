@@ -1,0 +1,55 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fef6e4;
+}
+
+header {
+    background: #ff5722;
+    padding: 20px;
+    color: white;
+    text-align: center;
+}
+
+nav a {
+    margin: 0 15px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffe7c4;
+}
+
+section {
+    padding: 25px;
+    background: white;
+    margin: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #ddd;
+}
+
+h2 {
+    color: #ff5722;
+}
+
+.product {
+    background: #ffe6d5;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 8px;
+}
+
+.product:hover {
+    background: #ffd1b3;
+    transition: 0.3s;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #ff5722;
+    color: white;
+    margin-top: 20px;
+}
